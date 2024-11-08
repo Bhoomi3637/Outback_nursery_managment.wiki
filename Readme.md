@@ -11,7 +11,7 @@
    - **Reports and Analytics**: Generate insightful reports to support business decisions.
 
 ## Project Structure
-
+   ```bash
    Outback_Nursery_Management/
    |-- index.html
    |-- css/
@@ -22,13 +22,13 @@
    |   |-- inventory.json
    |-- images/
    |-- README.md
-   
+   ```
 
 ## Setup Instructions
    1. **Clone the repository**:
-   
+   ```bash
    git clone [https://github.com/Bhoomi3637/outback-nursery-management.git](https://github.com/Bhoomi3637/outback-nursery-management.git)
-  
+   ```
 2. **Navigate to the project directory**:
   
    cd outback-nursery-management
@@ -36,7 +36,22 @@
 3. **Open the project in your preferred code editor**.
 4. **Ensure a local server is running**, such as XAMPP, WAMP, or a simple development server:
    ```bash
-   python -m http.server
+   **Access the project** by navigating to php- S localhost:8000
    ```
-5. **Access the project** by navigating to `http://localhost:8000` (or the port your server is using).
+5. ## Usage
+   - Open `index.html` in your web browser to start using the management interface.
+   - Use the provided options to manage inventory, handle customer data, and monitor orders.
+
+6. ## Technologies Used
+   - **HTML+Php** for structuring the web pages.
+   - **CSS** for styling and responsive design.
+
+
+7. ## Future Enhancements
+   - Integration with a database for persistent data storage.
+   - User authentication for secure access.
+   - Enhanced analytics with more detailed data insights.
+
+    Happy gardening with tech!
+
 
